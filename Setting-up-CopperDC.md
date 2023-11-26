@@ -1,0 +1,6 @@
+1. Download the latest release
+2. Place it the addons folder in your project (if you don't have one make one)
+3. Go to Edit > Project Settings > Plugins and enable the plugin
+4. Click the input map and create a new action called "open_debug" (it has to be this exactly)
+5. Bind "open_debug" to whatever key you want
+6. Run the game and press that key to test if the console opens
